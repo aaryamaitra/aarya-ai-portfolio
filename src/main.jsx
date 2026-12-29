@@ -22,24 +22,58 @@ const focusAreas = [
 ];
 
 const certifications = [
- image: '/aarya-ai-portfolio/certificates/introduction%20to%20gen%20AI%20and%20Agent%20.jpeg'
-
-image: '/aarya-ai-portfolio/certificates/Introduction%20to%20AI%20concepts.jpeg'
-
-image: '/aarya-ai-portfolio/certificates/Introduction%20to%20computer%20vision%20concepts.jpeg'
-
-image: '/aarya-ai-portfolio/certificates/Introduction%20to%20natural%20language%20processing%20concepts.jpeg'
-
-image: '/aarya-ai-portfolio/certificates/TATA%20forage%20.Data%20Visualization%20.jpeg'];
-
-const moreCertifications = [
-image: '/aarya-ai-portfolio/certificates/Introduction%20to%20AI%20speech%20concepts.jpeg'
-
-image: '/aarya-ai-portfolio/certificates/Introduction%20to%20AI-powered%20information%20extraction%20concepts.jpeg'
-
-image: '/aarya-ai-portfolio/certificates/GOOGLE.%20AI%20fundamentals.jpeg'
+  {
+    title: 'Introduction to Generative AI and Agents',
+    issuer: 'Microsoft',
+    tone: 'blue',
+    image: '/aarya-ai-portfolio/certificates/introduction%20to%20gen%20AI%20and%20Agent%20.jpeg'
+  },
+  {
+    title: 'Introduction to AI Concepts',
+    issuer: 'Microsoft',
+    tone: 'cyan',
+    image: '/aarya-ai-portfolio/certificates/Introduction%20to%20AI%20concepts.jpeg'
+  },
+  {
+    title: 'Introduction to Computer Vision Concepts',
+    issuer: 'Microsoft',
+    tone: 'lavender',
+    image: '/aarya-ai-portfolio/certificates/Introduction%20to%20computer%20vision%20concepts.jpeg'
+  },
+  {
+    title: 'Introduction to Natural Language Processing Concepts',
+    issuer: 'Microsoft',
+    tone: 'pink',
+    image: '/aarya-ai-portfolio/certificates/Introduction%20to%20natural%20language%20processing%20concepts.jpeg'
+  },
+  {
+    title: 'Data Visualisation: Empowering Business with Effective Insights',
+    issuer: 'Tata Group · Forage',
+    tone: 'lavender',
+    image: '/aarya-ai-portfolio/certificates/TATA%20forage%20.Data%20Visualization%20.jpeg'
+  },
 ];
 
+const moreCertifications = [
+  {
+    title: 'Introduction to AI Speech Concepts',
+    issuer: 'Microsoft',
+    tone: 'blue',
+    image: '/aarya-ai-portfolio/certificates/Introduction%20to%20AI%20speech%20concepts.jpeg'
+  },
+  {
+    title: 'Introduction to AI-Powered Information Extraction Concepts',
+    issuer: 'Microsoft',
+    tone: 'lavender',
+    image: '/aarya-ai-portfolio/certificates/Introduction%20to%20AI-powered%20information%20extraction%20concepts.jpeg'
+  },
+  {
+    title: 'AI Fundamentals',
+    issuer: 'Google · Coursera',
+    tone: 'cyan',
+    image: '/aarya-ai-portfolio/certificates/GOOGLE.%20AI%20fundamentals.jpeg'
+  },
+];
 function CertificateCard({ certificate, index, onPreview, visible = false }) {
   return <button className={`cert-card cert-image-card glass reveal ${certificate.tone} is-loaded ${visible ? 'visible' : ''}`} style={{'--delay':`${(index%3)*70}ms`}} type="button" onClick={() => onPreview(certificate)} aria-label={`View certificate: ${certificate.title}`}>
     <span className="certificate-image-frame">
