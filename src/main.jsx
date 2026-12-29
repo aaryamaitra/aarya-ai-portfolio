@@ -22,17 +22,22 @@ const focusAreas = [
 ];
 
 const certifications = [
-  { title: 'Introduction to Generative AI and Agents', issuer: 'Microsoft', tone: 'blue', image: '/certificates/introduction%20to%20gen%20AI%20and%20Agent%20.jpeg' },
-  { title: 'Introduction to AI Concepts', issuer: 'Microsoft', tone: 'cyan', image: '/certificates/Introduction%20to%20AI%20concepts.jpeg' },
-  { title: 'Introduction to Computer Vision Concepts', issuer: 'Microsoft', tone: 'lavender', image: '/certificates/Introduction%20to%20computer%20vision%20concepts.jpeg' },
-  { title: 'Introduction to Natural Language Processing Concepts', issuer: 'Microsoft', tone: 'pink', image: '/certificates/Introduction%20to%20natural%20language%20processing%20concepts.jpeg' },
-  { title: 'Data Visualisation: Empowering Business with Effective Insights', issuer: 'Tata Group · Forage', tone: 'lavender', image: '/certificates/TATA%20forage%20.Data%20Visualization%20.jpeg' },
-];
+ image: '/aarya-ai-portfolio/certificates/introduction%20to%20gen%20AI%20and%20Agent%20.jpeg'
+
+image: '/aarya-ai-portfolio/certificates/Introduction%20to%20AI%20concepts.jpeg'
+
+image: '/aarya-ai-portfolio/certificates/Introduction%20to%20computer%20vision%20concepts.jpeg'
+
+image: '/aarya-ai-portfolio/certificates/Introduction%20to%20natural%20language%20processing%20concepts.jpeg'
+
+image: '/aarya-ai-portfolio/certificates/TATA%20forage%20.Data%20Visualization%20.jpeg'];
 
 const moreCertifications = [
-  { title: 'Introduction to AI Speech Concepts', issuer: 'Microsoft', tone: 'blue', image: '/certificates/Introduction%20to%20AI%20speech%20concepts.jpeg' },
-  { title: 'Introduction to AI-Powered Information Extraction Concepts', issuer: 'Microsoft', tone: 'lavender', image: '/certificates/Introduction%20to%20AI-powered%20information%20extraction%20concepts.jpeg' },
-  { title: 'AI Fundamentals', issuer: 'Google · Coursera', tone: 'cyan', image: '/certificates/GOOGLE.%20AI%20fundamentals.jpeg' },
+image: '/aarya-ai-portfolio/certificates/Introduction%20to%20AI%20speech%20concepts.jpeg'
+
+image: '/aarya-ai-portfolio/certificates/Introduction%20to%20AI-powered%20information%20extraction%20concepts.jpeg'
+
+image: '/aarya-ai-portfolio/certificates/GOOGLE.%20AI%20fundamentals.jpeg'
 ];
 
 function CertificateCard({ certificate, index, onPreview, visible = false }) {
@@ -52,7 +57,7 @@ const achievements = [
   { title: 'Former NCC Cadet', text: 'Was a part of the National Cadet Corps (NCC), where I gained exposure to discipline, teamwork and leadership.', icon: ShieldCheck, tone: 'lavender' },
   { title: 'Inter-college badminton', text: 'Participated in inter-college badminton competitions.', icon: Trophy, tone: 'blue' },
   { title: 'College events', text: 'Participated in college technical symposiums and cultural events.', icon: Users, tone: 'pink' },
-  { title: 'Smart India Hackathon (SIH) – Participant', text: 'Participated in the Institute Hackathon 2026 for Smart India Hackathon 2026 at Kavikulguru Institute of Technology and Science on 8–9 September 2026, gaining experience in collaborative problem-solving, teamwork and exploring technology-based solutions.', icon: Trophy, tone: 'cyan', certificateLabel: 'Participation Certificate', certificateImageBase: '/certificates/HACKATHON.SIH.jpeg' },
+  { title: 'Smart India Hackathon (SIH) – Participant', text: 'Participated in the Institute Hackathon 2026 for Smart India Hackathon 2026 at Kavikulguru Institute of Technology and Science on 8–9 September 2026, gaining experience in collaborative problem-solving, teamwork and exploring technology-based solutions.', icon: Trophy, tone: 'cyan', certificateLabel: 'Participation Certificate', certificateImageBase: '/aarya-ai-portfolio/certificates/HACKATHON.SIH.jpeg' },
 ];
 
 const programmingSkills = [
@@ -126,7 +131,7 @@ function App() {
           <div className="eyebrow"><span className="status-dot" /> AVAILABLE FOR AI ENGINEER INTERNSHIPS</div>
           <h1>Building a little<br />closer to <span className="gradient-text">intelligence.</span></h1>
           <p className="hero-lede">Hi, I’m <strong>Aarya Sharad Maitra</strong>.<br />I’m interested in the ideas and engineering behind AI—and in making them useful.</p>
-          <div className="hero-actions"><a className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={17} /></a><a className="button button-quiet" href="#about">More about me <ArrowDown size={16} /></a><a className="button button-quiet" href="/Aarya_Maitra_Resume.pdf" download="Aarya_Maitra_Resume.pdf" aria-label="Download Resume"><Download size={16} /> Download Resume</a></div>
+          <div className="hero-actions"><a className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={17} /></a><a className="button button-quiet" href="#about">More about me <ArrowDown size={16} /></a><a className="button button-quiet" href="/aarya-ai-portfolio/Aarya_Maitra_Resume.pdf" download="Aarya_Maitra_Resume.pdf" aria-label="Download Resume"><Download size={16} /> Download Resume</a></div>
           <div className="hero-links"><a href="https://github.com/aaryamaitra" target="_blank" rel="noreferrer"><Github size={16} /> GitHub <ArrowUpRight size={12} /></a><span className="link-divider" /><a href="https://linkedin.com/in/aarya-maitra-83665a2a8" target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn <ArrowUpRight size={12} /></a></div>
         </div>
         <div className="hero-art" aria-label="Decorative abstract neural network illustration">
